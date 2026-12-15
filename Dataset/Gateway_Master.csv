@@ -1,0 +1,4 @@
+Gateway_ID,Gateway_Name,Status,Currency
+GW001,Razorpay,Active,INR
+GW002,Cashfree,Active,INR
+GW003,PayU,Active,INR
